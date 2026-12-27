@@ -9,6 +9,8 @@ Filmmaker and developer in Taipei, building tools for film crews and cars.
 | | |
 |---|---|
 | [**MyLuxCar 開放標準**](https://github.com/haomaitw/myluxcar-sdk) | 車機 App 與小工具的 SDK、檢查工具與範例。草案，歡迎參與 |
+| [**MyLuxCar UI**](https://github.com/haomaitw/myluxcar-ui) | 適合車內大螢幕的 Android 介面元件，純 Java |
+| [**MyLuxCar LRC**](https://github.com/haomaitw/myluxcar-lrc) | 同步歌詞解析與播放計時，純 Java |
 | [**ExtraLabs**](https://github.com/haomaitw/extralabs-downloads) | 給影像工作者的拷卡備份與資料夾比對工具。macOS、Windows 免費測試版 |
 
 ### 使用的技術
